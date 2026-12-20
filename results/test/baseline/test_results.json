@@ -1,0 +1,80 @@
+{
+  "clip_accuracy": 0.3333333333333333,
+  "report": {
+    "cancel": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "capture": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "filter_change": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "accuracy": 0.3333333333333333,
+    "macro avg": {
+      "precision": 0.16666666666666666,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.2222222222222222,
+      "support": 6.0
+    },
+    "weighted avg": {
+      "precision": 0.16666666666666666,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.2222222222222222,
+      "support": 6.0
+    }
+  },
+  "clips": [
+    {
+      "file": "cancel_p04_front.npz",
+      "true": "cancel",
+      "pred": "filter_change",
+      "confidence": 0.7608761787414551,
+      "windows": 9
+    },
+    {
+      "file": "cancel_p04_side.npz",
+      "true": "cancel",
+      "pred": "filter_change",
+      "confidence": 0.6340555548667908,
+      "windows": 9
+    },
+    {
+      "file": "capture_p04_front.npz",
+      "true": "capture",
+      "pred": "capture",
+      "confidence": 0.5956782102584839,
+      "windows": 9
+    },
+    {
+      "file": "capture_p04_side.npz",
+      "true": "capture",
+      "pred": "capture",
+      "confidence": 0.5379614233970642,
+      "windows": 9
+    },
+    {
+      "file": "filter_change_p04_front.npz",
+      "true": "filter_change",
+      "pred": "capture",
+      "confidence": 0.9975640177726746,
+      "windows": 9
+    },
+    {
+      "file": "filter_change_p04_side.npz",
+      "true": "filter_change",
+      "pred": "capture",
+      "confidence": 0.996220588684082,
+      "windows": 9
+    }
+  ]
+}

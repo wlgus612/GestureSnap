@@ -1,0 +1,50 @@
+[
+  {
+    "video": "cancel_p04_front.mp4",
+    "keypoints": "test_keypoints/cancel/cancel_p04_front.npz",
+    "frames": 156,
+    "detected": 156,
+    "fps": 30.0,
+    "label": "cancel"
+  },
+  {
+    "video": "cancel_p04_side.mp4",
+    "keypoints": "test_keypoints/cancel/cancel_p04_side.npz",
+    "frames": 158,
+    "detected": 158,
+    "fps": 30.0,
+    "label": "cancel"
+  },
+  {
+    "video": "capture_p04_front.mp4",
+    "keypoints": "test_keypoints/capture/capture_p04_front.npz",
+    "frames": 160,
+    "detected": 160,
+    "fps": 30.0,
+    "label": "capture"
+  },
+  {
+    "video": "capture_p04_side.mp4",
+    "keypoints": "test_keypoints/capture/capture_p04_side.npz",
+    "frames": 163,
+    "detected": 163,
+    "fps": 30.0,
+    "label": "capture"
+  },
+  {
+    "video": "filter_change_p04_front.mp4",
+    "keypoints": "test_keypoints/filter_change/filter_change_p04_front.npz",
+    "frames": 156,
+    "detected": 156,
+    "fps": 30.0,
+    "label": "filter_change"
+  },
+  {
+    "video": "filter_change_p04_side.mp4",
+    "keypoints": "test_keypoints/filter_change/filter_change_p04_side.npz",
+    "frames": 154,
+    "detected": 154,
+    "fps": 30.0,
+    "label": "filter_change"
+  }
+]

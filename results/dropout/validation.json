@@ -1,0 +1,24 @@
+{
+  "best_window_accuracy": 0.65625,
+  "clip_accuracy": 0.6666666666666666,
+  "clips": [
+    {
+      "file": "raw_keypoints/cancel/cancel_p02_side.npz",
+      "true": "cancel",
+      "pred": "capture",
+      "confidence": 0.9983972311019897
+    },
+    {
+      "file": "raw_keypoints/capture/capture_p02_front.npz",
+      "true": "capture",
+      "pred": "capture",
+      "confidence": 0.9413530230522156
+    },
+    {
+      "file": "raw_keypoints/filter_change/filter_change_p03_side.npz",
+      "true": "filter_change",
+      "pred": "filter_change",
+      "confidence": 0.9729782342910767
+    }
+  ]
+}

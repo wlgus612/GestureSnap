@@ -1,0 +1,146 @@
+[
+  {
+    "video": "cancel_p01_front.mp4",
+    "keypoints": "raw_keypoints/cancel/cancel_p01_front.npz",
+    "frames": 172,
+    "detected": 172,
+    "fps": 29.973860005808888,
+    "label": "cancel"
+  },
+  {
+    "video": "cancel_p01_side.mp4",
+    "keypoints": "raw_keypoints/cancel/cancel_p01_side.npz",
+    "frames": 164,
+    "detected": 164,
+    "fps": 29.97258604934511,
+    "label": "cancel"
+  },
+  {
+    "video": "cancel_p02_front.mp4",
+    "keypoints": "raw_keypoints/cancel/cancel_p02_front.npz",
+    "frames": 172,
+    "detected": 172,
+    "fps": 29.973860005808888,
+    "label": "cancel"
+  },
+  {
+    "video": "cancel_p02_side.mp4",
+    "keypoints": "raw_keypoints/cancel/cancel_p02_side.npz",
+    "frames": 181,
+    "detected": 181,
+    "fps": 29.975158708252827,
+    "label": "cancel"
+  },
+  {
+    "video": "cancel_p03_front.mp4",
+    "keypoints": "raw_keypoints/cancel/cancel_p03_front.npz",
+    "frames": 178,
+    "detected": 178,
+    "fps": 29.97474038731406,
+    "label": "cancel"
+  },
+  {
+    "video": "cancel_p03_side.mp4",
+    "keypoints": "raw_keypoints/cancel/cancel_p03_side.npz",
+    "frames": 175,
+    "detected": 175,
+    "fps": 29.97430773622609,
+    "label": "cancel"
+  },
+  {
+    "video": "capture_p01_front.mp4",
+    "keypoints": "raw_keypoints/capture/capture_p01_front.npz",
+    "frames": 172,
+    "detected": 172,
+    "fps": 29.973860005808888,
+    "label": "capture"
+  },
+  {
+    "video": "capture_p01_side.mp4",
+    "keypoints": "raw_keypoints/capture/capture_p01_side.npz",
+    "frames": 171,
+    "detected": 171,
+    "fps": 29.97370727432077,
+    "label": "capture"
+  },
+  {
+    "video": "capture_p02_front.mp4",
+    "keypoints": "raw_keypoints/capture/capture_p02_front.npz",
+    "frames": 174,
+    "detected": 174,
+    "fps": 29.974160206718345,
+    "label": "capture"
+  },
+  {
+    "video": "capture_p02_side.mp4",
+    "keypoints": "raw_keypoints/capture/capture_p02_side.npz",
+    "frames": 176,
+    "detected": 176,
+    "fps": 29.974453590689752,
+    "label": "capture"
+  },
+  {
+    "video": "capture_p03_front.mp4",
+    "keypoints": "raw_keypoints/capture/capture_p03_front.npz",
+    "frames": 165,
+    "detected": 165,
+    "fps": 29.97275204359673,
+    "label": "capture"
+  },
+  {
+    "video": "capture_p03_side.mp4",
+    "keypoints": "raw_keypoints/capture/capture_p03_side.npz",
+    "frames": 178,
+    "detected": 178,
+    "fps": 29.97474038731406,
+    "label": "capture"
+  },
+  {
+    "video": "filter_change_p01_front.mp4",
+    "keypoints": "raw_keypoints/filter_change/filter_change_p01_front.npz",
+    "frames": 171,
+    "detected": 171,
+    "fps": 29.97370727432077,
+    "label": "filter_change"
+  },
+  {
+    "video": "filter_change_p01_side.mp4",
+    "keypoints": "raw_keypoints/filter_change/filter_change_p01_side.npz",
+    "frames": 175,
+    "detected": 175,
+    "fps": 29.97430773622609,
+    "label": "filter_change"
+  },
+  {
+    "video": "filter_change_p02_front.mp4",
+    "keypoints": "raw_keypoints/filter_change/filter_change_p02_front.npz",
+    "frames": 170,
+    "detected": 170,
+    "fps": 29.973552747575667,
+    "label": "filter_change"
+  },
+  {
+    "video": "filter_change_p02_side.mp4",
+    "keypoints": "raw_keypoints/filter_change/filter_change_p02_side.npz",
+    "frames": 177,
+    "detected": 177,
+    "fps": 29.97459779847587,
+    "label": "filter_change"
+  },
+  {
+    "video": "filter_change_p03_front.mp4",
+    "keypoints": "raw_keypoints/filter_change/filter_change_p03_front.npz",
+    "frames": 177,
+    "detected": 177,
+    "fps": 29.97459779847587,
+    "label": "filter_change"
+  },
+  {
+    "video": "filter_change_p03_side.mp4",
+    "keypoints": "raw_keypoints/filter_change/filter_change_p03_side.npz",
+    "frames": 182,
+    "detected": 182,
+    "fps": 29.9752950864672,
+    "label": "filter_change"
+  }
+]
